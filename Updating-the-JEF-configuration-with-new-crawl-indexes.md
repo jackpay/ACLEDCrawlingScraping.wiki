@@ -15,4 +15,4 @@ Run the script `build_jef_config.py` with the parameters:
 2. The path where all crawl databases to be monitored are stored
 
 #### 3. Restart JEF:
-Re-run restart JEF using `jef-monitor.sh`.
+Restart JEF using `jef-monitor.sh`.
