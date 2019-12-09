@@ -1,7 +1,7 @@
 # Updating the JEF configuration with new crawl indexes
 
 `build_jef_config.py`
-This is used to update the JEF crawler monitoring with newly created crawler indexes. This is a required step as JEF does not do this automatically and cannot be configured with multiple indexes at once within its admin console. 
+This is used to update the JEF crawler monitor with newly created crawler indexes. This is a required step as JEF does not do this automatically and cannot be configured with multiple indexes at once within its admin console. 
 
 The steps need update JEF with new crawl indexes
 
