@@ -5,10 +5,10 @@ This is used to update the JEF crawler monitoring with newly created crawler ind
 
 The steps need update JEF with new crawl indexes
 
-**1. Stop any existing running instance of JEF**
+**** 1. Stop any existing running instance of JEF
 Stop whichever process which ran the JEF script `jef-monitor.sh`.
 
-**2. Update the JEF config**
+**** 2. Update the JEF config
 Run the script `build_jef_config.py` with the parameters:
 1. The path to original or template configuration file `jefconfig.xml`
 * This can be found in `<JEF_ROOT>/conf'
