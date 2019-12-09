@@ -4,7 +4,7 @@ To run this program navigate to the `m52BLAHJ` jar with the necessary input para
 
 The parameters required to submit seeds to JQM are as follows.
 
-### Parameter 1:The seeds to be crawled.
+### Parameter 1: The seeds to be crawled.
 #### Preparing the seed urls for submission. 
 The process expects a json file containing at minimum a collection of seed urls, with potentially any desired metadata.
 An example of what form this json file should take can be found in the file 'seed.json'
