@@ -5,5 +5,8 @@ NB: Configuring and mapping these nodes to queues etc.. is done within the JQM a
 This is simply a convenience script for managing multiple nodes which share a purpose (e.g. multiple crawler nodes and/or multiple scraper nodes). 
 
 The parameters for this script are as follows:
+1. The number of nodes 
+2. The name of the node - e.g. 'crawler' or 'scraper'
+3. The action - [start|stop|restart|createnode] 
 
    
