@@ -16,4 +16,19 @@ Edit and add these lines to your `bash_profile` or similar.
 `export PATH=JQM_ROOT/bin:$PATH`  
 
 ### Configuring JQM to use postgres
+* Open file `$JQM_ROOT/conf/resources.xml`.
+* Comment out all except the postgres 'resource' configuration.
+* Install the latest postgres JDBC driver.
+1. Download from here `https://jdbc.postgresql.org/download.html`.
+2. Add JDBC driver to `$JQM_ROOT/ext`.
+
+* Add jqm elements to postgres.
+1. Login to postgres.
+2. Run the following:
+`create database jqm template template1;`
+`create user jqm with password 'jqm';`
+`grant all privileges on database jqm to jqm;`
+
+ 
+
 
