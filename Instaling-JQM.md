@@ -1,0 +1,19 @@
+## This documentation refers to JQM version 2.2.1
+
+Specific documentation for this version can be found here.
+`https://jqm.readthedocs.io/en/jqm-all-2.2.1`
+
+### Download JQM
+`wget  https://github.com/enioka/jqm/releases/download/jqm-all-2.2.1/jqm-2.2.1.tar.gz`
+
+### Unpack into an appropriate location
+e.g. `~/Documents/jqm`
+`tar xvf jqm-2.2.1.tar.gz`
+
+### Set JQM global variables
+Edit and add these lines to your `bash_profile` or similar.
+`export JQM_ROOT='<PATH-TO-JQM>/jqm-2.2.1'`
+`export PATH=JQM_ROOT/bin:$PATH`  
+
+### Configuring JQM to use postgres
+
