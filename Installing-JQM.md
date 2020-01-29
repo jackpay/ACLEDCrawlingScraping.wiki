@@ -6,8 +6,10 @@ Specific documentation for this version can be found here.
 ### Download JQM
 `wget  https://github.com/enioka/jqm/releases/download/jqm-all-2.2.1/jqm-2.2.1.tar.gz`
 
-### Unpack into an appropriate location
-e.g. `~/Documents/jqm`
+### Unpack into an appropriate location 
+
+(e.g. `~/Documents/jqm`)
+
 `tar xvf jqm-2.2.1.tar.gz`
 
 ### Set JQM global variables
@@ -22,12 +24,19 @@ Edit and add these lines to your `bash_profile` or similar.
 1. Download from here `https://jdbc.postgresql.org/download.html`.
 2. Add JDBC driver to `$JQM_ROOT/ext`.
 
-* Add jqm elements to postgres.
-1. Login to postgres.
+### Configure postres
+1. Login to postgres as postgres.
+
+`psql -U postgres`
+ 
 2. Run the following:
+
 `create database jqm template template1;`
+
 `create user jqm with password 'jqm';`
+
 `grant all privileges on database jqm to jqm;`
+
 
  
 
