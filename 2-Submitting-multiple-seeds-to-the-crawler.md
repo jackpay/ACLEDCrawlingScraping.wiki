@@ -7,7 +7,7 @@ The parameters required to submit seeds to JQM are as follows.
 ### Preliminary steps for submitting multiple seeds:
 * Generate the csv from which the seed list json file can be generated. This will typically be some variation on the source list provided by the client (ACLED).
 * The .csv file is has three required fields in order for the crawling/scraping architecture to operate properly.  
-1. `SOURCE` - this field specifies the root URL or domain which is crawled and must be identical to those sources named in the `acled_source` table of the `acled_camunda` database.
+1. `SOURCE` - this field specifies the root URL or domain which is crawled and must be identical to those sources named in the `acled_source` table in the `acled_camunda` database.
 2. `LINK` - The is the precise starting seed URL presented to a crawler. 
 3. `SCRAPER` - The individual **name** of the scraper json file, which defines the scraping rules for the specific domain expressed in `LINK`.  
 **NB: The directory containing all scrapers is specified in the crawler JobDef `xml` (an example of which is given in this project).**
