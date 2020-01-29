@@ -9,7 +9,8 @@ The parameters required to submit seeds to JQM are as follows.
 * The .csv file is has three required fields in order for the crawling/scraping architecture to operate properly.  
 1. `SOURCE` - this field specifies the root URL or domain which is crawled and must be identical to those sources named in the `acled_source` table of the `acled_camunda` database.
 2. `LINK` - The is the precise starting seed URL presented to a crawler. 
-3. `SCRAPER` - The individual name of the scraper json file, which defines the scraping rules for the specific domain expressed in `LINK`.
+3. `SCRAPER` - The individual **name** of the scraper json file, which defines the scraping rules for the specific domain expressed in `LINK`. 
+### NB: The directory containing all scrapers is specified in the crawler JobDef `xml` (an example of this is given in this project).
 
 * The python file `build_seed_list.py` (provided in this repo) can be used to generate the seed json file. This script also allows the specification of a black-list (seed exclusion) or white-list (exclusive seed inclusion).
 
