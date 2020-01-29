@@ -16,6 +16,7 @@ Specific documentation for this version can be found here.
 Edit and add these lines to your `bash_profile` or similar.
 
 `export JQM_ROOT='<PATH-TO-JQM>/jqm-2.2.1'`
+
 `export PATH=JQM_ROOT/bin:$PATH`  
 
 ### Configuring JQM to use postgres
@@ -41,8 +42,8 @@ Edit and add these lines to your `bash_profile` or similar.
 ## Creating nodes
 
 * Most operations are communicated to JQM either using the provided `jqm.sh` script or the Admin console (described below).
-* Nodes are created in JQM using the call `./jqm.sh createnode` (included in JQM). 
-* To specify the name if the node the global variable `JQM_NODE` must be set (otherwise the a default name is used, which is typically the current user login-name).
+* Nodes are created in JQM using the call `./jqm.sh createnode`. 
+* To specify the name of the node the global variable `JQM_NODE` must be set (otherwise a default name is used, which is typically the current user login-name).
 
 `export JQM_NODE=<NODE_NAME>`
 
