@@ -4,7 +4,7 @@
 
 e.g. `screen -S <INDICATIVE_SCREEN_NAME>`
 
-# Specific screen sessions.
+### Specific screen sessions.
 
 It is suggested you create five screens for the processes:
 1. Seed submission - submitting multiple seeds to JQM.
