@@ -37,6 +37,18 @@ Edit and add these lines to your `bash_profile` or similar.
 
 `grant all privileges on database jqm to jqm;`
 
+## Creating nodes
+
+* Most operations are communicated to JQM either using the provided `jqm.sh` script or the Admin console (described below).
+* Nodes are created in JQM using the call `./jqm.sh createnode` (included in JQM). 
+* To specify the name if the node the global variable `JQM_NODE` must be set (otherwise the a default name is used, which is typically the current user login-name).
+
+`export JQM_NODE=<NODE_NAME>`
+
+`./jqm.sh createnode`
+
+
+
 
  
 
