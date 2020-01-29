@@ -20,8 +20,8 @@ The parameters required to submit seeds to JQM are as follows.
 * Typically it is useful to set this process up as a separate screen on the server. e.g. `screen -S SEEDSUBMISSION`.
 * The program(jar)/project containing the submission service is `m52-norconex-crawler`.
 * The main class of the submission service is `uk.ac.susx.tag.norconex.jobqueuemanager.CrawlerSubmissionService`.
-* The two main parameters of the submission service given below.
-**e.g. `java -cp m52-norconex-crawler-x.x.x.jar uk.ac.susx.tag.norconex.jobqueuemanager.CrawlerSubmissionService '<SEED_JSON_LOCATION>/sample-source.json' '<PROPS_LOCATION>/crawlmanager.properties` **
+* The two main parameters of the submission service given below.  
+e.g. `java -cp m52-norconex-crawler-x.x.x.jar uk.ac.susx.tag.norconex.jobqueuemanager.CrawlerSubmissionService '<SEED_JSON_LOCATION>/sample-source.json' '<PROPS_LOCATION>/crawlmanager.properties` 
 
 
 ### Parameter 1: The seeds to be crawled.
