@@ -14,6 +14,7 @@ Specific documentation for this version can be found here.
 
 ### Set JQM global variables
 Edit and add these lines to your `bash_profile` or similar.
+
 `export JQM_ROOT='<PATH-TO-JQM>/jqm-2.2.1'`
 `export PATH=JQM_ROOT/bin:$PATH`  
 
