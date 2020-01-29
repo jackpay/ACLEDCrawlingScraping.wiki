@@ -1,7 +1,9 @@
 # Setting up the environment
 
 * It can be useful to setup an individual screen session for each component of managing the crawling/scraping architecture. 
+
 e.g. `screen -S <INDICATIVE_SCREEN_NAME>`
+
 It is suggested you create five screens for the processes:
 1. Seed submission - submitting multiple seeds to JQM
 2. Crawl polling   - incremental crawl monitoring and submission).
